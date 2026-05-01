@@ -36,7 +36,7 @@ export default function Page(){
 
       <div className="flex-1 p-6">
         {page==="home" && (
-          <div className="h-[50vh] bg-cover rounded flex items-center justify-center text-white"
+          <div className="h-[50vh] bg-cover rounded flex items-center justify-center text-black"
             style={{backgroundImage:`url(${img.home})`}}>
             <h1>Welcome Store</h1>
           </div>
